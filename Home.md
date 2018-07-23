@@ -7,21 +7,21 @@
 **Files structure**
 
 > * app
-  * controllers
-    * users.js
-  * core
-    * routes
-      * formPost.js
-      * get.js
-      * post.js
-      * put.js
-    * app.js
-    * db.js
-    * router.js
-  * modules
-    * 1.0
-      * users
-        * POST_authenticate.js
+>  * controllers
+>    * users.js
+>  * core
+>    * routes
+>      * formPost.js
+>      * get.js
+>      * post.js
+>      * put.js
+>    * app.js
+>    * db.js
+>    * router.js
+>  * modules
+>    * 1.0
+>      * users
+>        * POST_authenticate.js
 
 **Used libraries**
 
